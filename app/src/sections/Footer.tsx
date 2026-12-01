@@ -54,6 +54,7 @@ export default function Footer() {
           </p>
         </div>
       </div>
+      <p className="pb-6 text-center text-xs text-smoke/70">Разработано Викторией Саламашко</p>
     </footer>
   );
 }
